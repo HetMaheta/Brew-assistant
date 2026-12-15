@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily Brew Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo">&#9749;</span><div><b>Daily Brew</b><small>Assistant &amp; Support Desk</small></div></div>
+  <nav class="tabs" id="tabs">
+    <button class="on" data-tab="chat">Brew Buddy</button>
+    <button data-tab="desk">Support Desk</button>
+    <button data-tab="results">Results</button>
+  </nav>
+  <div id="provider" class="chip">connecting...</div>
+</header>
+
+<main>
+  <!-- ============================ BREW BUDDY ============================ -->
+  <section id="tab-chat" class="grid2">
+    <div class="card chatcard">
+      <div id="demo-banner" class="banner" hidden></div>
+      <div id="messages" class="messages" aria-live="polite">
+        <div class="bubble bot"><div class="txt">Hi! I'm Brew Buddy, Daily Brew's assistant. Ask me about brewing, storage, caffeine, offers or delivery. &#9749;</div></div>
+      </div>
+      <div id="samples" class="samples"></div>
+      <div class="composer">
+        <input id="q" type="text" placeholder="Ask a question, e.g. How long does cold brew last?" autocomplete="off" maxlength="400">
+        <button id="send" class="btn primary">Send</button>
+      </div>
+      <label class="toggle"><input type="checkbox" id="compare"> Compare with baseline (also runs the expensive version, so you can see the saving)</label>
+    </div>
+
+    <aside class="side">
+      <div class="card">
+        <h3>Cost meter</h3>
+        <p class="muted small">Only counts questions answered in compare mode, so both versions see the same questions.</p>
+        <div class="meter" id="meter">
+          <div class="mcol"><span class="lbl">Baseline</span><b id="m-base-cost">&#8377;0</b><span id="m-base-tok" class="muted small">0 tokens</span></div>
+          <div class="mcol good"><span class="lbl">Optimised</span><b id="m-mine-cost">&#8377;0</b><span id="m-mine-tok" class="muted small">0 tokens</span></div>
+        </div>
+        <div id="saving" class="saving muted">Turn on "Compare" and ask something.</div>
+      </div>
+      <div class="card">
+        <h3>How an answer is produced</h3>
+        <ul class="how">
+          <li><span class="tag t-cache">Cache</span> Same question seen before: reply instantly, 0 tokens.</li>
+          <li><span class="tag t-short">No LLM call</span> "Where is my order?" gets a fixed hand-over message.</li>
+          <li><span class="tag t-ret">Retrieval</span> Only the 2-3 most relevant knowledge entries are sent (BM25).</li>
+          <li><span class="tag t-model">Routing</span> Small cheap model by default; big model for medical, angry or Hinglish questions.</li>
+        </ul>
+      </div>
+    </aside>
+  </section>
+
+  <!-- ============================ SUPPORT DESK ============================ -->
+  <section id="tab-desk" hidden>
+    <div class="stats" id="stats"></div>
+    <form class="searchbar card" id="searchform">
+      <input id="search" type="text" placeholder="Search by phone number, order ID or AWB, e.g. 9876500011, DB10232, DL883355" autocomplete="off">
+      <button class="btn primary" type="submit">Search</button>
+    </form>
+    <div class="grid2 desk">
+      <div class="card queue">
+        <div class="queuehead">
+          <h3>Open tickets</h3>
+          <div class="pills" id="filters">
+            <button class="pill on" data-f="all">All</button>
+            <button class="pill" data-f="delayed">Delayed</button>
+            <button class="pill" data-f="multi">Repeat</button>
+          </div>
+        </div>
+        <div id="tickets" class="tlist"></div>
+      </div>
+      <div class="card detail" id="detail"></div>
+    </div>
+  </section>
+
+  <!-- ============================ RESULTS ============================ -->
+  <section id="tab-results" hidden>
+    <div class="card" id="res-top"></div>
+    <div id="res-list"></div>
+  </section>
+</main>
+<div id="toast" class="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+id: kb-019
+topic: health-safety
+text: Daily Brew Hazelnut Cold Brew uses natural hazelnut flavouring and is made in a facility that also handles nuts. If you have an allergy, read the label and check with your doctor before drinking.

@@ -1,0 +1,3 @@
+id: kb-013
+topic: offers
+text: Shipping is free on orders above ₹499. Below that, a flat shipping fee of ₹49 applies.

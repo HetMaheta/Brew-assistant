@@ -1,0 +1,3 @@
+id: kb-007
+topic: brewing
+text: Grind size guide for Daily Brew beans: coarse for cold brew and French press, medium for drip machines and pour-over, fine for moka pot and espresso. We sell whole beans only, so grind them just before brewing.

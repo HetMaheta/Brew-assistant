@@ -1,0 +1,3 @@
+id: kb-015
+topic: returns
+text: If a product arrives damaged or leaking, share your order number and a clear photo with the support team within 48 hours of delivery. We will arrange a replacement or refund. Refunds are credited to the original payment method within 5–7 business days after approval.

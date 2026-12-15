@@ -1,0 +1,3 @@
+id: kb-009
+topic: storage
+text: Keep Daily Brew Instant Coffee in a dry, airtight jar and close the lid tightly after each use. Use within 6 months of opening. Never put a wet spoon in the jar.

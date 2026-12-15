@@ -1,0 +1,3 @@
+id: kb-011
+topic: products
+text: Daily Brew cold brew is ready to drink. Shake the bottle gently and serve it chilled over ice. You can mix it with milk, tonic or water to taste.

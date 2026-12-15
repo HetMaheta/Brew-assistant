@@ -1,0 +1,3 @@
+id: kb-020
+topic: orders
+text: We deliver to most pin codes across India. Enter your pin code at checkout to check availability. We do not ship outside India yet.

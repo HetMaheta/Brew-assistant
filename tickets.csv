@@ -1,0 +1,38 @@
+ticket_id,customer_phone,created_at,channel,message,status
+T501,9876500011,2026-11-26T11:00:00,whatsapp,where is my order??,open
+T502,9876500033,2026-11-26T12:30:00,email,"I never got my coffee, refund please",open
+T503,9876500033,2026-11-25T15:00:00,whatsapp,order kahan hai??,open
+T504,9876500033,2026-11-25T17:00:00,instagram,Refund status kya hai?,open
+T505,9876500022,2026-11-25T08:00:00,whatsapp,my parcel is showing shipped for many days,open
+T506,7997376311,2026-11-26T11:00:00,whatsapp,pls update on my order status,open
+T507,7997376311,2026-11-26T03:00:00,whatsapp,Package says delivered but I haven't received it,open
+T508,6168685487,2026-11-26T13:00:00,whatsapp,Delivery is late. Need it urgently,open
+T509,6168685487,2026-11-25T12:00:00,email,order kahan hai??,open
+T510,6168685487,2026-11-25T13:00:00,whatsapp,Please cancel my order,open
+T511,6171822782,2026-11-26T17:00:00,email,Delivery is late. Need it urgently,open
+T512,6171822782,2026-11-25T11:00:00,email,my parcel is showing shipped for many days,open
+T513,6171822782,2026-11-25T21:00:00,instagram,order kahan hai??,open
+T514,6193802620,2026-11-25T18:00:00,instagram,"Wrong item received, need replacement",open
+T515,6193802620,2026-11-26T11:00:00,email,Delivery is late. Need it urgently,open
+T516,6485807836,2026-11-25T19:00:00,email,my parcel is showing shipped for many days,open
+T517,9059325250,2026-11-25T13:00:00,whatsapp,"Order not received yet, please update",open
+T518,8744431351,2026-11-26T10:00:00,email,"Order not received yet, please update",open
+T519,6067626765,2026-11-25T18:00:00,email,my parcel is showing shipped for many days,open
+T520,8688623924,2026-11-25T19:00:00,email,Package says delivered but I haven't received it,open
+T521,6742684145,2026-11-25T23:00:00,email,Delivery is late. Need it urgently,open
+T522,9042232536,2026-11-25T13:00:00,whatsapp,my parcel is showing shipped for many days,open
+T523,8342661797,2026-11-26T04:00:00,email,Package says delivered but I haven't received it,open
+T524,9120183667,2026-11-26T13:00:00,whatsapp,Package says delivered but I haven't received it,open
+T525,9379965075,2026-11-25T13:00:00,email,Package says delivered but I haven't received it,open
+T526,6278681447,2026-11-18T18:00:00,whatsapp,where is my order??,closed
+T527,6940244550,2026-11-23T18:00:00,whatsapp,my parcel is showing shipped for many days,closed
+T528,8667116845,2026-11-14T18:00:00,whatsapp,Please cancel my order,closed
+T529,9147859696,2026-11-09T18:00:00,email,"I never got my coffee, refund please",closed
+T530,9842701039,2026-11-12T18:00:00,email,"I never got my coffee, refund please",closed
+T531,8939172513,2026-11-16T18:00:00,email,"Order not received yet, please update",closed
+T532,7710947775,2026-11-08T18:00:00,email,pls update on my order status,closed
+T533,7174612004,2026-11-16T18:00:00,email,Delivery is late. Need it urgently,closed
+T534,9662702895,2026-11-10T18:00:00,whatsapp,"Wrong item received, need replacement",closed
+T535,8171467741,2026-11-08T18:00:00,email,"Order not received yet, please update",closed
+T536,8374741124,2026-11-11T18:00:00,whatsapp,order kahan hai??,closed
+T537,6864492519,2026-11-21T18:00:00,whatsapp,Delivery is late. Need it urgently,closed

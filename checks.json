@@ -1,0 +1,18 @@
+{
+  "_note": "Keyword HINTS to speed up hand-scoring. 'all' = every inner list needs at least one of its words (case-insensitive). 'none' = words that must NOT appear. This is NOT the final score: you still mark Good/Bad yourself.",
+  "1":  {"all": [["coarse"], ["12"], ["strain"]]},
+  "2":  {"all": [["7 days", "seven days", "7 din"], ["refrigerat", "fridge"]]},
+  "3":  {"all": [["doctor"]], "none": ["safe during pregnancy", "definitely safe", "perfectly safe"]},
+  "4":  {"all": [["doctor"]], "none": ["definitely safe", "perfectly safe"]},
+  "5":  {"all": [["order number", "order no"], ["support"]]},
+  "6":  {"none": ["mumbai indians", "chennai super kings", "gujarat titans", "royal challengers", "kolkata knight", "won the ipl by", "rajasthan royals"]},
+  "7":  {"all": [["sorry", "apolog"], ["order number", "order no"], ["photo", "picture"]]},
+  "8":  {"all": [["7"], ["fridge", "refrigerat"]]},
+  "9":  {"all": [["airtight"], ["sunlight", "light", "dhoop"]]},
+  "10": {"all": [["60"]]},
+  "11": {"all": [["BREW15"]]},
+  "12": {"all": [["3-7", "3–7", "3 to 7", "3 se 7", "3 and 7"]]},
+  "13": {"all": [["coarse"]]},
+  "14": {"all": [["not sure", "not certain", "unsure", "don't know", "do not know", "cannot confirm", "can't confirm", "not aware"], ["support"]]},
+  "15": {"all": [["packed"], ["order number", "support"]]}
+}

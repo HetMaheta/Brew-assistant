@@ -1,0 +1,15 @@
+{
+  "_note": "USD per MILLION tokens. Groq prices were checked on groq.com/pricing. Others are from memory: VERIFY on the provider's pricing page before using them in your README. For a model not listed here, add it or set PRICE_IN_USD_PER_M / PRICE_OUT_USD_PER_M in .env.",
+  "usd_inr": 90,
+  "usd_inr_note": "Update to the current USD to INR rate (or set USD_INR in .env).",
+  "models": {
+    "llama-3.1-8b-instant":    {"in": 0.05, "out": 0.08},
+    "llama-3.3-70b-versatile": {"in": 0.59, "out": 0.79},
+    "gemini-2.5-flash":        {"in": 0.30, "out": 2.50},
+    "gemini-2.5-flash-lite":   {"in": 0.10, "out": 0.40},
+    "gpt-4o":                  {"in": 2.50, "out": 10.00},
+    "gpt-4o-mini":             {"in": 0.15, "out": 0.60},
+    "mock-big":                {"in": 0.59, "out": 0.79},
+    "mock-small":              {"in": 0.05, "out": 0.08}
+  }
+}
